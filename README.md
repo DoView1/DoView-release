@@ -15,7 +15,7 @@
   <a href="https://github.com/DoView1/DoView-release/issues">문의·오류 제보</a>
 </p>
 
-이 저장소는 DoView의 **공식 배포와 사용자 안내**를 제공합니다. Windows, Linux, macOS에서 Rust 기반 **DoView 1.4.0**을 사용할 수 있습니다.
+이 저장소에서 DoView 공식 배포 파일과 사용 안내를 확인할 수 있습니다. **Windows와 Linux는 1.4.3**, **macOS는 1.4.0**을 선택하세요.
 
 <a id="download-ko"></a>
 
@@ -23,17 +23,17 @@
 
 | 운영체제 | 버전 | 다운로드 |
 | --- | --- | --- |
-| Windows x64 | 1.4.0 | [설치 EXE](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-Setup-1.4.0.exe) · [오프라인 설치 + WebView2](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-Setup-1.4.0-Offline-x64.exe) · [포터블 ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView.v1.4.0.zip) |
-| Windows x64 · Microsoft Store | 1.4.2.0 | [스토어에서 설치](https://apps.microsoft.com/detail/9NCQ91P0RMMW) |
-| Linux x86-64 | 1.4.0 | [DEB](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-amd64.deb) · [AppImage](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-x86_64.AppImage) · [포터블 tar.gz](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-x64.tar.gz) |
+| Windows x64 | 1.4.3 | [설치 EXE](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-Setup-1.4.3.exe) · [오프라인 설치 + WebView2](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-Setup-1.4.3-Offline-x64.exe) · [포터블 ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView.v1.4.3.zip) |
+| Windows x64 · Microsoft Store | 1.4.3.0 | [스토어에서 설치](https://apps.microsoft.com/detail/9NCQ91P0RMMW) |
+| Linux x86-64 | 1.4.3 | [DEB](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-amd64.deb) · [AppImage](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-x86_64.AppImage) · [포터블 tar.gz](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-x64.tar.gz) |
 | macOS · Apple Silicon | 1.4.0 | [DMG](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-arm64.dmg) · [포터블 ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-arm64.zip) |
 | macOS · Intel | 1.4.0 | [DMG](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-x64.dmg) · [포터블 ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-x64.zip) |
 
-[최신 릴리스](https://github.com/DoView1/DoView-release/releases/latest) · [1.4.0 변경 사항](https://github.com/DoView1/DoView-release/releases/tag/v1.4.0) · [SHA-256 체크섬](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/SHA256SUMS.txt)
+[최신 릴리스](https://github.com/DoView1/DoView-release/releases/latest) · [1.4.3 변경 사항](https://github.com/DoView1/DoView-release/releases/tag/v1.4.3) · [SHA-256 체크섬](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/SHA256SUMS.txt)
 
-일반 열람에는 계정이나 AI 엔진이 필요하지 않습니다. 선택형 로컬 AI 엔진은 **Windows x64 전용**입니다. Microsoft Store의 패키지 버전 1.4.2.0에는 앱 1.4.0이 들어 있습니다.
+일반 열람에는 계정이나 AI 엔진이 필요하지 않습니다. 선택형 로컬 AI 엔진은 **Windows x64 전용**입니다. Microsoft Store의 패키지 버전 1.4.3.0에는 앱 1.4.3이 들어 있습니다.
 
-GitHub의 Windows 설치 파일은 미서명입니다. 내려받은 EXE를 확인하려면 PowerShell에서 `Get-FileHash .\DoView-Setup-1.4.0.exe`를 실행하고 위 체크섬과 비교해 주세요.
+GitHub의 Windows 설치 파일은 미서명입니다. 내려받은 EXE를 확인하려면 PowerShell에서 `Get-FileHash .\DoView-Setup-1.4.3.exe`를 실행하고 위 체크섬과 비교해 주세요.
 
 ### 설치와 업데이트
 
@@ -41,9 +41,14 @@ GitHub의 Windows 설치 파일은 미서명입니다. 내려받은 EXE를 확�
 - **Windows 포터블** · ZIP 전체를 새 폴더에 풀고 최상위 `DoView.exe`를 실행하세요. 설정과 읽기 기록은 그 옆의 `Data` 폴더에 저장됩니다. 1.3.2 이상은 앱 내 업데이트를 지원합니다. 수동으로 업데이트할 때는 앱을 종료하고 **기존 `Data` 폴더를 보존**하세요.
 - **Linux** · glibc 2.35 이상, GTK 3, WebKitGTK 4.1이 필요합니다. Ubuntu에서는 `libwebkit2gtk-4.1-0`을 설치하세요. DEB는 배포판의 패키지 관리자로 설치하고, AppImage는 실행 권한을 준 뒤 여세요. 포터블은 tar.gz 전체를 풀고 `./doview`를 실행하세요. AppImage는 사용자 설정 폴더, tar.gz는 앱 옆 `Data` 폴더를 사용합니다.
 - **macOS** · macOS 13.5 이상에서 칩에 맞는 DMG를 열고 앱을 응용 프로그램 폴더로 옮기세요. 포터블은 ZIP 전체를 쓰기 가능한 폴더에 풀고 `doview-portable.json`을 앱 옆에 두세요. 첫 실행 후 그곳에 `Data`가 생겼는지 확인하세요. **Mac 앱은 임시 서명(ad hoc) 상태이며 Apple Developer ID 서명과 공증이 없어 첫 실행이 차단될 수 있습니다.**
-- **Linux와 macOS 업데이트** · Linux 1.3.6 AppImage에서는 앱 내 업데이트로 1.4.0을 받을 수 있습니다. 1.4.0에서는 앱에서 새 버전을 확인한 뒤 브라우저에서 해당 파일을 내려받아 설치하세요. 포터블을 교체할 때는 기존 `Data` 폴더를 보존하세요.
+- **Linux와 macOS 업데이트** · 이 페이지에서 운영체제에 맞는 파일을 내려받으세요. Mac에서는 위 표의 1.4.0을 사용하세요. 포터블을 교체할 때는 기존 `Data` 폴더를 보존하세요.
 
 ## ✨ 주요 기능
+
+- **통합 열기** · Windows와 Linux에서 `Ctrl+O`로 파일과 폴더를 한 창에서 선택할 수 있습니다. 압축 파일도 그대로 여세요. 페이지 모드에서 재생을 누르면 슬라이드 쇼가 시작됩니다.
+- **웹 이미지** · 상단 탭을 더블클릭하거나 사이드바에 공개 주소를 붙여넣으세요. 목록을 먼저 보거나 바로 읽을 수 있습니다. `/album/1~10` 또는 `?page=1~3`처럼 숫자 범위를 넣으면 최대 20개 문서를 한 번에 조회할 수 있습니다.
+- **웹 라이브러리** · 웹 폴더에 이미지 주소를 모으고 작품의 제목과 표지를 고르세요. 연재의 새 회차를 확인하거나 작품을 오프라인으로 저장할 수 있습니다. 이 기능은 Windows와 Linux 1.4.3에서 제공합니다.
+- **주소와 개인정보** · 사이트와 이미지 서버에 직접 접속합니다. 로그인이 필요하거나 스크립트로만 표시되는 페이지는 열리지 않을 수 있습니다. 저장한 주소와 쿼리가 평문으로 남을 수 있습니다. 개인 정보가 없는 공개 주소를 사용하세요.
 
 - **다양한 읽기 방식** · 페이지·이어서 스크롤·격자 보기, 한 쪽·두 쪽 보기, 좌→우·우→좌 읽기, 자동 스크롤과 전체 화면을 지원합니다. 새 설정의 기본 맞춤은 **화면 전체 맞춤**이며 기존에 저장한 설정은 유지합니다.
 - **문서와 전자책** · PDF, EPUB, DOCX, 텍스트를 열고 검색합니다. PDF는 문서 보기와 텍스트 보기, EPUB는 원본 보기와 읽기 보기를 제공합니다. 텍스트 읽기에서는 글꼴·글자 크기·줄 간격·본문 너비·배경을 조절할 수 있습니다.
@@ -87,7 +92,7 @@ Windows·Linux 공개판의 기본값입니다. 앱의 **단축키 설정**에�
 
 | 단축키 | 기능 |
 | --- | --- |
-| `Ctrl+O` / `Ctrl+Shift+O` | 파일 / 폴더 열기 |
+| `Ctrl+O` / `Ctrl+Shift+O` | 열기 / 폴더만 열기 |
 | `Ctrl+Tab` | 사이드바 열기·닫기 |
 | `L` | 라이브러리 열기·닫기 |
 | `B` | 현재 문서 북마크 켜기·끄기 |
@@ -134,23 +139,23 @@ PDF·DOCX·EPUB의 문서/원본 보기에서는 일부 동작이 다릅니다. 
 
 ## English
 
-**DoView is a free local image and document viewer** for webtoons, manga, photos, ebooks and text. This repository provides official downloads and user information for **DoView 1.4.0**, now built with Rust for Windows, Linux and macOS.
+**DoView is a free image and document viewer** for webtoons, comics, photos, ebooks and text. Download **1.4.3 for Windows and Linux** or **1.4.0 for macOS** below.
 
 ### 📦 Download
 
 | Platform | Version | Downloads |
 | --- | --- | --- |
-| Windows x64 | 1.4.0 | [Installer EXE](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-Setup-1.4.0.exe) · [Offline installer + WebView2](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-Setup-1.4.0-Offline-x64.exe) · [Portable ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView.v1.4.0.zip) |
-| Windows x64 · Microsoft Store | 1.4.2.0 | [Get it from Microsoft Store](https://apps.microsoft.com/detail/9NCQ91P0RMMW) |
-| Linux x86-64 | 1.4.0 | [DEB](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-amd64.deb) · [AppImage](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-x86_64.AppImage) · [Portable tar.gz](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-linux-x64.tar.gz) |
+| Windows x64 | 1.4.3 | [Installer EXE](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-Setup-1.4.3.exe) · [Offline installer + WebView2](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-Setup-1.4.3-Offline-x64.exe) · [Portable ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView.v1.4.3.zip) |
+| Windows x64 · Microsoft Store | 1.4.3.0 | [Get it from Microsoft Store](https://apps.microsoft.com/detail/9NCQ91P0RMMW) |
+| Linux x86-64 | 1.4.3 | [DEB](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-amd64.deb) · [AppImage](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-x86_64.AppImage) · [Portable tar.gz](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/DoView-1.4.3-linux-x64.tar.gz) |
 | macOS · Apple Silicon | 1.4.0 | [DMG](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-arm64.dmg) · [Portable ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-arm64.zip) |
 | macOS · Intel | 1.4.0 | [DMG](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-x64.dmg) · [Portable ZIP](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/DoView-1.4.0-mac-x64.zip) |
 
-[Latest release](https://github.com/DoView1/DoView-release/releases/latest) · [1.4.0 release notes](https://github.com/DoView1/DoView-release/releases/tag/v1.4.0) · [SHA-256 checksums](https://github.com/DoView1/DoView-release/releases/download/v1.4.0/SHA256SUMS.txt)
+[Latest release](https://github.com/DoView1/DoView-release/releases/latest) · [1.4.3 release notes](https://github.com/DoView1/DoView-release/releases/tag/v1.4.3) · [SHA-256 checksums](https://github.com/DoView1/DoView-release/releases/download/v1.4.3/SHA256SUMS.txt)
 
-Ordinary viewing requires no account or AI engine. The optional local AI engine is available on **Windows x64 only**. Microsoft Store package 1.4.2.0 contains app version 1.4.0.
+Ordinary viewing requires no account or AI engine. The optional local AI engine is available on **Windows x64 only**. Microsoft Store package 1.4.3.0 contains app version 1.4.3.
 
-The Windows installer from GitHub is unsigned. To verify the download, run `Get-FileHash .\DoView-Setup-1.4.0.exe` in PowerShell and compare the result with the SHA-256 checksums above.
+The Windows installer from GitHub is unsigned. To verify the download, run `Get-FileHash .\DoView-Setup-1.4.3.exe` in PowerShell and compare the result with the SHA-256 checksums above.
 
 ### Installation and updates
 
@@ -158,9 +163,14 @@ The Windows installer from GitHub is unsigned. To verify the download, run `Get-
 - **Windows portable** · Extract the whole ZIP to a new folder and run the top-level `DoView.exe`. The adjacent `Data` folder holds settings and reading records. Versions 1.3.2 and later support in-app updates. For a manual update, close DoView and **preserve your existing `Data` folder**.
 - **Linux** · Requires glibc 2.35 or later, GTK 3 and WebKitGTK 4.1 (`libwebkit2gtk-4.1-0` on Ubuntu). Install the DEB with your package manager or mark the AppImage executable before launching it. For a portable profile, extract the entire tar.gz and run `./doview`. AppImage uses your user profile. The tar.gz keeps data in the adjacent `Data` folder.
 - **macOS** · Requires macOS 13.5 or later. Open the DMG for your processor and drag DoView into Applications. For a portable profile, extract the entire ZIP into a writable folder. Keep `doview-portable.json` next to the app and check that `Data` appears there after the first launch. **The Mac apps are ad hoc signed and lack Apple Developer ID signing and notarization. macOS may block the first launch.**
-- **Linux and macOS updates** · The Linux 1.3.6 AppImage can update to 1.4.0 in the app. In version 1.4.0, check for updates in DoView and install the matching file from your browser. When updating the portable edition, keep your existing `Data` folder.
+- **Linux and macOS updates** · Choose the download for your system in the table above. Mac users should use 1.4.0. When updating the portable edition, preserve your existing `Data` folder.
 
 ### ✨ Features
+
+- **Open files and folders** · On Windows and Linux, use `Ctrl+O` to select a file, folder or archive in one dialog. In page mode, press Play for a slideshow.
+- **Web images** · Double-click a tab or paste a public URL into the sidebar. Preview the list or start reading right away. A range like `/album/1~10` or `?page=1~3` can combine up to 20 documents.
+- **Web library** · Collect image URLs in web folders, set titles and covers, check for new chapters or save works offline. Web features are available on Windows and Linux in 1.4.3.
+- **URLs and privacy** · The app contacts sites and image hosts directly. Pages that require sign-in or scripts may not load. Saved URLs and queries can remain in plain text. Use public links without personal information.
 
 - **Flexible reading** · Switch between page, continuous scroll and grid views. Read one or two pages at a time in either direction, scroll automatically or go full screen. **Fit entire image** is the default for new profiles. Your saved preferences carry over.
 - **Documents and ebooks** · Open and search PDF, EPUB, DOCX and text. Switch between document and text views for PDFs, or between the original layout and reader view for EPUBs. Adjust fonts, size, line spacing, width and backgrounds in the text reader.
@@ -204,7 +214,7 @@ These are the defaults for the public Windows and Linux builds. Customize them i
 
 | Key | Action |
 | --- | --- |
-| `Ctrl+O` / `Ctrl+Shift+O` | Open file / folder |
+| `Ctrl+O` / `Ctrl+Shift+O` | Open / Open folder only |
 | `Ctrl+Tab` | Toggle sidebar |
 | `L` | Toggle library |
 | `B` | Toggle the current document's bookmark |
