@@ -6,11 +6,11 @@
 
 # DoView 개인정보 처리방침
 
-**시행일: 2026년 11월 12일 (2026-11-12)**  
+**시행일: 2026년 12월 15일 (2026-12-15)**  
 **운영자 및 개인정보 문의 담당: DoView**  
 **문의: [yym0760@gmail.com](mailto:yym0760@gmail.com)**
 
-이 방침은 Windows용 DoView 1.3.4의 설치형·포터블과 Microsoft Store용 패키지에 적용됩니다. Store판에 대한 설명은 해당 경로로 제공되는 경우의 처리 방식이며, Store 출시를 의미하지 않습니다.
+이 방침은 DoView 데스크톱 앱의 설치형·포터블과 Microsoft Store판에 적용됩니다. 웹 이미지 관련 안내는 해당 기능이 포함된 버전에 적용됩니다.
 
 ## 1. PC에서 처리하는 정보와 목적
 
@@ -36,13 +36,21 @@ DoView는 사용자가 선택한 이미지·문서·압축 파일을 열고 읽�
 
 이러한 서비스의 별도 처리 및 보관 기준은 각 서비스 정책을 확인해 주세요: [GitHub 개인정보 처리방침](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Microsoft 개인정보처리방침](https://privacy.microsoft.com/privacystatement), [Google 개인정보처리방침](https://policies.google.com/privacy). 외부 서비스는 해당 정책에 따라 다른 국가의 서버에서 정보를 처리할 수 있습니다. DoView는 외부 서비스의 접속 기록과 보관 기간을 직접 관리하지 않습니다.
 
+### 웹 이미지와 웹 폴더
+
+공개 주소를 열거나 검색, 미리보기, 구독 확인, 저장을 요청하면 앱은 입력한 사이트와 연결된 웹페이지·이미지 제공 서버에 직접 접속합니다. 이들 서버는 IP 주소, 요청 시각, 요청한 경로와 검색어 등 쿼리 매개변수, 프로그램 및 연결 정보를 받을 수 있습니다. 일부 이미지 요청에는 출처 사이트의 도메인이 포함됩니다. 공개 HTTP 주소를 사용하면 경로와 내용이 암호화되지 않습니다. 가능하면 HTTPS를 사용하세요. 브라우저에서 로그인 쿠키를 가져오지 않습니다.
+
+일반 웹 탭은 최근 파일이나 재시작할 탭으로 저장하지 않습니다. 직접 등록한 사이트, 폴더, 연재와 저장한 작품의 주소·제목·표지, 선택한 이미지와 읽기 기록은 기기에 남을 수 있습니다. 저장한 주소와 쿼리는 평문으로 기록될 수 있으므로 비밀번호, 인증 정보, 개인 식별 정보가 포함된 주소를 사용하지 마세요. 등록한 사이트와 구독을 주기적으로 자동 조회하지 않습니다.
+
+오프라인 사본, 일부 전송 파일과 캐시가 기기에 남을 수 있습니다. 앱의 웹 라이브러리와 저장 공간 관리 기능을 이용해 보관한 항목을 정리할 수 있습니다. 직접 만든 ZIP 백업은 암호화되지 않으며 저장한 주소, 이미지, 책갈피 및 주석을 포함할 수 있습니다. 읽기 위치 코드에는 주소와 이미지 대신 식별용 해시와 읽은 시각·완독 상태 등이 포함됩니다. 자동으로 클라우드에 동기화하지 않습니다. 백업과 위치 코드는 신뢰하는 기기에서만 공유하고 필요 없을 때 사본도 삭제하세요.
+
 ## 4. 로컬 정보의 보관·삭제와 보호
 
-포터블은 실행 파일 옆의 `Data` 폴더를, 설치형은 Windows 사용자 프로필의 앱 데이터 위치를 사용합니다. 설정과 설치 방식에 따라 위치가 달라지며, Store판은 기존 데스크톱판 프로필을 이어 쓸 수 있습니다. 임시 파일은 Windows 임시 폴더 등에 남을 수 있습니다.
+포터블은 실행 파일 옆의 `Data` 폴더를, 설치형과 Linux AppImage는 운영체제의 사용자 프로필 내 앱 데이터 위치를 사용합니다. 설정과 설치 방식에 따라 위치가 달라지며, Store판은 기존 데스크톱판 프로필을 이어 쓸 수 있습니다. 임시 파일은 Windows 임시 폴더 등에 남을 수 있습니다.
 
 읽기 기록·메모·번역 캐시는 사용자가 지우거나 앱의 캐시 정리 기능이 삭제할 때까지 남을 수 있습니다. 앱의 기록·캐시 삭제 기능을 이용하거나, 필요한 자료를 백업한 뒤 앱을 종료하고 해당 로컬 데이터를 삭제할 수 있습니다. 앱을 삭제해도 기존 데스크톱판 데이터나 사용자가 복사한 백업까지 모두 지워지는 것은 아닙니다. 원본 문서는 사용자가 관리합니다. 운영자는 사용자의 PC에 있는 자료를 원격으로 열람하거나 대신 삭제할 수 없습니다.
 
-로컬 기록 전체를 앱 자체 암호화 저장소로 보호하는 방식은 아닙니다. PC 계정·파일 접근 권한과 디스크 보호 설정에 따라 보호 수준이 달라집니다. 공유 PC에서는 저장 기록과 백업의 접근 권한을 확인해 주세요. 다운로드에는 HTTPS와 패키지 무결성 검증을 사용합니다.
+로컬 기록 전체를 앱 자체 암호화 저장소로 보호하는 방식은 아닙니다. PC 계정·파일 접근 권한과 디스크 보호 설정에 따라 보호 수준이 달라집니다. 공유 PC에서는 저장 기록과 백업의 접근 권한을 확인해 주세요. Windows 앱 내 업데이트는 HTTPS를 사용하고 패키지 무결성을 확인합니다.
 
 ## 5. 문의, 개인정보 요청과 AI 결과 신고
 
@@ -62,11 +70,11 @@ DoView는 사용자가 선택한 이미지·문서·압축 파일을 열고 읽�
 
 # DoView Privacy Policy
 
-**Effective date: November 12, 2026 (2026-11-12)**  
+**Effective date: December 15, 2026 (2026-12-15)**  
 **Operator and privacy contact: DoView**  
 **Email: [yym0760@gmail.com](mailto:yym0760@gmail.com)**
 
-This policy applies to the Windows installer, portable edition and Microsoft Store package of DoView 1.3.4. References to the Store edition explain how that distribution works when available; they do not announce a Store release.
+This policy covers DoView desktop installers, portable editions and the Microsoft Store edition. The web image section applies to versions with that feature.
 
 ## 1. Information processed on your PC
 
@@ -92,13 +100,21 @@ Engine downloads contact GitHub and its file delivery services. Those servers ma
 
 For those services' separate processing and retention practices, see the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement), [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement), and [Google Privacy Policy](https://policies.google.com/privacy). External services may process information on servers in other countries under their policies. DoView does not directly control their access logs or retention periods.
 
+### Web images and folders
+
+When you open a public URL, search, preview a work, check subscriptions or request a download, the app connects directly to the site and linked page and image hosts. They may receive your IP address, request time, requested path and query parameters including search terms, and app and connection details. Some image requests include the referring site's domain. HTTP leaves paths and content unencrypted. Use HTTPS when possible. DoView does not import login cookies from your browser.
+
+Ordinary web tabs are excluded from recent files and session restoration. Sites, folders, series and works you save can leave URLs, titles, covers, selected images and reading records on your device. Saved URLs and query parameters can be stored in plain text. Avoid addresses that contain passwords, authorization details or personal identifiers. The app does not periodically poll registered sites or subscriptions.
+
+Offline copies, partial transfers and caches may remain on your device. Manage saved items using the web library and storage controls. ZIP backups you create are unencrypted and can include saved addresses, images, bookmarks and annotations. Reading progress codes contain identifiers in the form of hashes, reading times and completion information in place of URLs or images. DoView does not automatically sync this information to the cloud. Share backups and codes only with trusted devices and delete copies you no longer need.
+
 ## 4. Local retention, deletion and protection
 
-The portable edition uses a `Data` folder beside the executable; installed editions use app data in your Windows user profile. Locations depend on settings and distribution, and the Store edition may reuse an existing desktop profile. Temporary files can remain in locations such as the Windows temporary folder.
+The portable edition uses a `Data` folder beside the app. Installed editions and the Linux AppImage use the user profile on the operating system. Locations depend on settings and distribution. The Store edition may reuse an existing desktop profile. Temporary files can remain in locations such as the operating system’s temporary folder.
 
 Reading records, notes and translation caches may remain until you delete them or the app's cache cleanup removes them. Use the app's history and cache controls, or back up anything you need, close the app and remove the relevant local data. Uninstalling does not necessarily remove an existing desktop profile or copies you backed up. You control your original documents. The operator cannot remotely inspect or delete data on your PC.
 
-The app does not place all local records in an app-encrypted vault. Protection depends on your PC account, file access permissions and disk protection settings. On shared PCs, review access to saved records and backups. Downloads use HTTPS and package integrity checks.
+The app does not place all local records in an app-encrypted vault. Protection depends on your PC account, file access permissions and disk protection settings. On shared PCs, review access to saved records and backups. Windows in-app updates use HTTPS and package integrity checks.
 
 ## 5. Support, privacy requests and AI-result reports
 
